@@ -106,12 +106,17 @@ addEventListener("DOMContentLoaded",function(){
   new IntersectionObserver(function(e){s.classList.toggle("on",!e[0].isIntersecting)}).observe(document.getElementById("top"));
 });
 </script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq("set","autoConfig",false,"4186522481490282");fbq('init','4186522481490282');fbq('track','PageView');
+document.addEventListener('click',function(e){if(e.target.closest('a[href*="hop.clickbank.net"]'))fbq('track','ViewContent',{content_name:'pillow'})});
+</script>
 
 </main>
 <div class="sticky"><a href="https://hop.clickbank.net/?affiliate=dwmedia26&amp;vendor=derilaergo&amp;tid=derilasticky">See the butterfly pillow &raquo;</a></div>
 <footer>
   <p><strong>Disclosure:</strong> This is an advertorial and contains an affiliate link. If you buy through it, Daily Wellness Media may earn a commission at no extra cost to you.</p>
-  <p>This content is for general information only and is not medical advice. Individual results vary. If you have ongoing pain, talk to a doctor.</p>
+  <p>This content is for general information only and is not medical advice. Individual results vary. If you have ongoing pain, talk to a doctor. This page uses the Meta Pixel to measure visits and clicks.</p>
   <p>&copy; 2026 Daily Wellness Media</p>
 </footer>
 </body>
